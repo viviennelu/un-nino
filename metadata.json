@@ -1,0 +1,6 @@
+{
+  "name": "El Niño Storm Operations — Flood Preparedness Escape Room",
+  "description": "Facilitator control center and live participant emergency display for a timed El Niño flood preparedness escape room simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
